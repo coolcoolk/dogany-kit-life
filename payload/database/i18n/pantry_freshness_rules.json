@@ -1,0 +1,871 @@
+{
+ "_doc": "보관기한 rules: days per storage as [sealed, opened] (null = no table days; package date only), 'thawed' = fridge days after thaw (null = not supported). A missing storage key = no deadline. Every value is the SHORTER end of the quoted range. Package dates always win. Verified 2026-11-16 against the sources below (USDA hosts refuse this host; read through the Wayback snapshots listed).",
+ "sources": {
+  "fsis_chart": {
+   "title": "FoodSafety.gov Cold Food Storage Chart (USDA FSIS; Date Last Reviewed September 19, 2023)",
+   "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+   "read": "http://web.archive.org/web/20261108032107/https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+  },
+  "foodkeeper": {
+   "title": "USDA FSIS FoodKeeper data (foodkeeper.json, Data_Version_Number 128, current)",
+   "url": "https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json",
+   "read": "http://web.archive.org/web/20250702182320/https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json"
+  },
+  "fsis_thaw": {
+   "title": "USDA FSIS The Big Thaw - Safe Defrosting Methods",
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods",
+   "read": "http://web.archive.org/web/20261103202835/https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods"
+  },
+  "fsis_leftovers": {
+   "title": "USDA FSIS Leftovers and Food Safety",
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+   "read": "http://web.archive.org/web/20261115011455/https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+  },
+  "mfds_terms": {
+   "title": "식약처 식품공전 제1. 총칙 3. 용어의 풀이 35) (storage temperature meaning of 냉장 / 냉동)",
+   "url": "https://www.foodsafetykorea.go.kr/popup/safefoodlife/food/foodRvlv/foodRvlvDetail.do?rvlv_no=3",
+   "quote": "35)'냉장' 또는 '냉동' 이라 함은 이 고시에서 따로 정하여진 것을 제외하고는 냉장은 0∼10℃, 냉동은 -18℃이하를 말한다."
+  }
+ },
+ "order": [
+  "ground_meat",
+  "processed_meat",
+  "red_meat",
+  "poultry",
+  "fish",
+  "greens",
+  "bok_choy",
+  "sprouts",
+  "broccoli_mushroom",
+  "cucumber",
+  "pepper",
+  "zucchini",
+  "cabbage",
+  "green_onion",
+  "carrot",
+  "apple",
+  "strawberry",
+  "banana",
+  "grape",
+  "citrus",
+  "blueberry",
+  "kiwi",
+  "peach",
+  "watermelon",
+  "melon",
+  "egg",
+  "tofu",
+  "milk",
+  "yogurt",
+  "cream",
+  "cheese"
+ ],
+ "rules": {
+  "ground_meat": {
+   "words": [
+    "다진",
+    "간고기",
+    "갈은",
+    "민스"
+   ],
+   "fridge": [
+    1,
+    1
+   ],
+   "freezer": [
+    90,
+    90
+   ],
+   "thawed": 1,
+   "cite": [
+    {
+     "src": "fsis_chart",
+     "row": "Hamburger, ground meats and ground poultry",
+     "quote": "Hamburger, ground beef, turkey, chicken, other poultry, veal, pork, lamb, and mixtures of them | 1 to 2 days | 3 to 4 months"
+    },
+    {
+     "src": "fsis_thaw",
+     "row": "Refrigerator Thawing",
+     "quote": "ground meat, stew meat, poultry, seafood, should remain safe and good quality for an additional day or two before cooking"
+    }
+   ]
+  },
+  "processed_meat": {
+   "words": [
+    "햄",
+    "소시지",
+    "베이컨"
+   ],
+   "fridge": [
+    7,
+    3
+   ],
+   "freezer": [
+    30,
+    30
+   ],
+   "thawed": 3,
+   "cite": [
+    {
+     "src": "fsis_chart",
+     "row": "Bacon and sausage",
+     "quote": "Bacon | 1 week | 1 month"
+    },
+    {
+     "src": "fsis_chart",
+     "row": "Bacon and sausage",
+     "quote": "Sausage, fully cooked, from chicken, turkey, pork, or beef | 1 week | 1 to 2 months"
+    },
+    {
+     "src": "fsis_chart",
+     "row": "Luncheon meat",
+     "quote": "Opened package or deli sliced | 3 to 5 days | 1 to 2 months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Sausages, precooked (Food Purchased Frozen)",
+     "quote": "Refrigerate 3-4 Days; DOP_Freeze 1-2 Months"
+    }
+   ],
+   "note": "sealed = bacon / fully cooked sausage 1 week; opened = deli-sliced 3; thawed = precooked sausage after thaw 3. Raw sausage (1 to 2 days) is not keyword-matched: Korean 소시지 is sold fully cooked."
+  },
+  "red_meat": {
+   "words": [
+    "돼지",
+    "소고기",
+    "쇠고기",
+    "삼겹",
+    "뒷다리",
+    "앞다리",
+    "목살",
+    "갈비",
+    "양고기",
+    "안심",
+    "등심",
+    "불고기",
+    "한우"
+   ],
+   "fridge": [
+    3,
+    3
+   ],
+   "freezer": [
+    120,
+    120
+   ],
+   "thawed": 3,
+   "cite": [
+    {
+     "src": "fsis_chart",
+     "row": "Fresh beef, veal, lamb, and pork",
+     "quote": "Steaks | 3 to 5 days | 4 to 12 months ... Chops | 3 to 5 days | 4 to 12 months ... Roasts | 3 to 5 days | 4 to 12 months"
+    },
+    {
+     "src": "fsis_thaw",
+     "row": "Refrigerator Thawing",
+     "quote": "red meat cuts (such as beef, pork or lamb roasts, chops and steaks) 3 to 5 days"
+    }
+   ]
+  },
+  "poultry": {
+   "words": [
+    "닭",
+    "오리",
+    "칠면조"
+   ],
+   "fridge": [
+    1,
+    1
+   ],
+   "freezer": [
+    180,
+    180
+   ],
+   "thawed": 1,
+   "cite": [
+    {
+     "src": "fsis_chart",
+     "row": "Fresh poultry",
+     "quote": "Chicken or turkey, whole | 1 to 2 days | 1 year ... Chicken or turkey, pieces | 1 to 2 days | 9 months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Duckling, domestic or wild, whole",
+     "quote": "DOP_Refrigerate 1-2 Days; DOP_Freeze 6 Months"
+    },
+    {
+     "src": "fsis_thaw",
+     "row": "Refrigerator Thawing",
+     "quote": "ground meat, stew meat, poultry, seafood, should remain safe and good quality for an additional day or two before cooking"
+    }
+   ],
+   "note": "freezer = duck 6 months, the shortest matched kind."
+  },
+  "fish": {
+   "words": [
+    "생선",
+    "연어",
+    "고등어",
+    "새우",
+    "오징어",
+    "조개",
+    "해산물",
+    "광어",
+    "참치",
+    "꽃게"
+   ],
+   "fridge": [
+    1,
+    1
+   ],
+   "freezer": [
+    60,
+    60
+   ],
+   "thawed": 1,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Fatty fish, bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",
+     "quote": "DOP_Refrigerate 1-2 Days; DOP_Freeze 2-3 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Lean fish, cod, flounder, haddock, halibut, sole, etc.",
+     "quote": "DOP_Refrigerate 1-2 Days; DOP_Freeze 6-8 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Shrimp, crayfish / Squid",
+     "quote": "DOP_Refrigerate 1-3 Days; DOP_Freeze 6-18 Months"
+    },
+    {
+     "src": "fsis_chart",
+     "row": "Fin Fish",
+     "quote": "Fatty Fish (bluefish, catfish, mackerel, mullet, salmon, tuna, etc.) | 1 - 3 Days | 2 - 3 Months"
+    },
+    {
+     "src": "fsis_thaw",
+     "row": "Refrigerator Thawing",
+     "quote": "ground meat, stew meat, poultry, seafood, should remain safe and good quality for an additional day or two before cooking"
+    }
+   ],
+   "note": "fridge 1 = fish / shrimp / squid shorter end; freezer 60 = fatty fish (연어, 고등어, 참치) 2 months."
+  },
+  "greens": {
+   "words": [
+    "샐러드",
+    "상추",
+    "시금치",
+    "깻잎",
+    "쌈채소",
+    "루꼴라",
+    "양상추",
+    "케일"
+   ],
+   "fridge": [
+    3,
+    2
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Lettuce, leaf, spinach",
+     "quote": "DOP_Refrigerate 3-7 Days; Freeze Not Recommended"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Bagged greens, leaf, spinach, lettuce, etc.",
+     "quote": "Unopened product will last 3 - 5 days after date on bag; after opening it will last 2 days."
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Kale",
+     "quote": "DOP_Refrigerate 3-5 Days"
+    }
+   ],
+   "note": "양상추 (iceberg, 1-2 weeks) shares the leaf-greens value: shorter is the safe side."
+  },
+  "bok_choy": {
+   "words": [
+    "청경채"
+   ],
+   "fridge": [
+    2,
+    2
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Bok choy",
+     "quote": "DOP_Refrigerate 2-3 Days; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "sprouts": {
+   "words": [
+    "콩나물",
+    "숙주"
+   ],
+   "fridge": [
+    5,
+    5
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Bean sprouts",
+     "quote": "DOP_Refrigerate 5-10 Days"
+    }
+   ]
+  },
+  "broccoli_mushroom": {
+   "words": [
+    "브로콜리",
+    "버섯"
+   ],
+   "fridge": [
+    3,
+    3
+   ],
+   "freezer": [
+    300,
+    300
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Broccoli and broccoli raab (rapini)",
+     "quote": "DOP_Refrigerate 3-5 Days; DOP_Freeze 10-12 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Mushrooms",
+     "quote": "DOP_Refrigerate 3-7 Days; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "cucumber": {
+   "words": [
+    "오이"
+   ],
+   "fridge": [
+    4,
+    4
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Cucumbers",
+     "quote": "DOP_Refrigerate 4-6 Days"
+    }
+   ]
+  },
+  "pepper": {
+   "words": [
+    "파프리카",
+    "피망"
+   ],
+   "fridge": [
+    4,
+    4
+   ],
+   "freezer": [
+    180,
+    180
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Peppers",
+     "quote": "DOP_Refrigerate 4-14 Days; DOP_Freeze 6-8 Months"
+    }
+   ]
+  },
+  "zucchini": {
+   "words": [
+    "애호박"
+   ],
+   "fridge": [
+    4,
+    4
+   ],
+   "freezer": [
+    300,
+    300
+   ],
+   "room": [
+    1,
+    1
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Squash, summer and zucchini",
+     "quote": "DOP_Pantry 1-5 Days; DOP_Refrigerate 4-5 Days; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "cabbage": {
+   "words": [
+    "양배추"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "freezer": [
+    300,
+    300
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Cabbage",
+     "quote": "DOP_Refrigerate 1-2 Weeks; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "green_onion": {
+   "words": [
+    "대파",
+    "쪽파"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "freezer": [
+    300,
+    300
+   ],
+   "room": [
+    30,
+    30
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Onions, spring or green",
+     "quote": "DOP_Pantry 1 Months; DOP_Refrigerate 1 Weeks; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "carrot": {
+   "words": [
+    "당근"
+   ],
+   "fridge": [
+    14,
+    14
+   ],
+   "freezer": [
+    300,
+    300
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Carrots, parsnips",
+     "quote": "DOP_Refrigerate 2-3 Weeks; DOP_Freeze 10-12 Months"
+    }
+   ]
+  },
+  "apple": {
+   "words": [
+    "사과"
+   ],
+   "fridge": [
+    28,
+    28
+   ],
+   "room": [
+    21,
+    21
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Apples",
+     "quote": "DOP_Pantry 3 Weeks; DOP_Refrigerate 4-6 Weeks; Freeze 8 Months"
+    }
+   ]
+  },
+  "strawberry": {
+   "words": [
+    "딸기",
+    "라즈베리"
+   ],
+   "fridge": [
+    2,
+    2
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Strawberries / Raspberries",
+     "quote": "DOP_Refrigerate 2-3 Days; Freeze 8-12 Months"
+    }
+   ]
+  },
+  "banana": {
+   "words": [
+    "바나나"
+   ],
+   "fridge": [
+    3,
+    3
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Bananas",
+     "quote": "Refrigerate 3 Days; Freeze 2-3 Months"
+    }
+   ],
+   "note": "FoodKeeper gives no room-temperature days for bananas: 실온 bananas carry no table deadline."
+  },
+  "grape": {
+   "words": [
+    "포도"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "room": [
+    1,
+    1
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Grapes",
+     "quote": "DOP_Pantry 1 Days; DOP_Refrigerate 1 Weeks; Freeze 1 Months"
+    }
+   ]
+  },
+  "citrus": {
+   "words": [
+    "귤",
+    "오렌지",
+    "레몬",
+    "자몽"
+   ],
+   "fridge": [
+    10,
+    10
+   ],
+   "room": [
+    10,
+    10
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Citrus fruit, lemon, lime, orange, grapefruit, tangerines, clementines",
+     "quote": "DOP_Pantry 10 Days; DOP_Refrigerate 10-21 Days"
+    }
+   ]
+  },
+  "blueberry": {
+   "words": [
+    "블루베리"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Blueberries",
+     "quote": "DOP_Refrigerate 1-2 Weeks; Freeze 8-12 Months"
+    }
+   ]
+  },
+  "kiwi": {
+   "words": [
+    "키위"
+   ],
+   "fridge": [
+    3,
+    3
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Kiwi fruit",
+     "quote": "Refrigerate 3-6 Days"
+    }
+   ]
+  },
+  "peach": {
+   "words": [
+    "복숭아",
+    "자두"
+   ],
+   "fridge": [
+    3,
+    3
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Peaches, nectarines, plums, pears, sapote",
+     "quote": "Refrigerate 3-5 Days; Freeze 2 Months"
+    }
+   ]
+  },
+  "watermelon": {
+   "words": [
+    "수박"
+   ],
+   "fridge": [
+    3,
+    2
+   ],
+   "room": [
+    1,
+    1
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Watermelon",
+     "quote": "DOP_Pantry 1-2 Days; DOP_Refrigerate 3-4 Days; Freeze 12 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Melons",
+     "quote": "DOP_Refrigerate 2 Weeks; Refrigerate_After_Opening 2-4 Days; Freeze 1 Months"
+    }
+   ],
+   "note": "opened (cut) = melons after opening 2."
+  },
+  "melon": {
+   "words": [
+    "참외",
+    "멜론"
+   ],
+   "fridge": [
+    14,
+    2
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Melons",
+     "quote": "DOP_Refrigerate 2 Weeks; Refrigerate_After_Opening 2-4 Days; Freeze 1 Months"
+    }
+   ]
+  },
+  "egg": {
+   "words": [
+    "달걀",
+    "계란"
+   ],
+   "fridge": [
+    21,
+    21
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "fsis_chart",
+     "row": "Eggs",
+     "quote": "Raw eggs in shell | 3 to 5 weeks | Do not freeze in shell."
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Eggs, in shell",
+     "quote": "DOP_Refrigerate 3-5 Weeks"
+    }
+   ]
+  },
+  "tofu": {
+   "words": [
+    "두부"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "freezer": [
+    150,
+    150
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Tofu",
+     "quote": "DOP_Refrigerate 1 Weeks; DOP_Freeze 5 Months"
+    }
+   ],
+   "note": "FoodKeeper gives no separate opened time for tofu; opened = sealed."
+  },
+  "milk": {
+   "words": [
+    "우유"
+   ],
+   "fridge": [
+    null,
+    5
+   ],
+   "freezer": [
+    90,
+    90
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Milk, plain or flavored",
+     "quote": "Refrigerate_Metric: Package use-by date; DOP_Freeze 3 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Milk , shelf-stable",
+     "quote": "DOP_Pantry 6-12 Months; Refrigerate_After_Opening 5-7 Days"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Milk , ultra-pasteurized",
+     "quote": "Refrigerate 1-3 Months; Refrigerate_After_Opening 7-10 Days"
+    }
+   ],
+   "note": "sealed = package date only (no table days); opened = 5, the shortest milk after-opening range."
+  },
+  "yogurt": {
+   "words": [
+    "요거트",
+    "요구르트"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "freezer": [
+    30,
+    30
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Yogurt",
+     "quote": "DOP_Refrigerate 1-2 Weeks; Freeze 1-2 Months"
+    }
+   ]
+  },
+  "cream": {
+   "words": [
+    "생크림"
+   ],
+   "fridge": [
+    10,
+    7
+   ],
+   "freezer": [
+    90,
+    90
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Cream, heavy",
+     "quote": "DOP_Refrigerate 10 Days; DOP_Freeze 3-4 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Cream, whipping, ultrapasteurized",
+     "quote": "DOP_Refrigerate 1 Months; Refrigerate_After_Opening 1 Weeks"
+    }
+   ]
+  },
+  "cheese": {
+   "words": [
+    "치즈"
+   ],
+   "fridge": [
+    7,
+    7
+   ],
+   "freezer": [
+    180,
+    180
+   ],
+   "thawed": null,
+   "cite": [
+    {
+     "src": "foodkeeper",
+     "row": "Cheese, soft such as brie, bel paese, goat",
+     "quote": "DOP_Refrigerate 1-2 Weeks; DOP_Freeze 6 Months"
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Cheese, hard such as cheddar, swiss, block parmesan",
+     "quote": "DOP_Refrigerate 6 Months; Refrigerate_After_Opening 3-4 Weeks; DOP_Freeze 6 Months"
+    }
+   ],
+   "note": "soft cheese 1 week is the shorter end of the matched kinds."
+  },
+  "cooked": {
+   "words": [],
+   "fridge": [
+    3,
+    3
+   ],
+   "freezer": [
+    60,
+    60
+   ],
+   "thawed": 3,
+   "cite": [
+    {
+     "src": "fsis_leftovers",
+     "row": "Store Leftovers Safely",
+     "quote": "Leftovers can be kept in the refrigerator for 3 to 4 days or frozen for 3 to 4 months."
+    },
+    {
+     "src": "fsis_leftovers",
+     "row": "Thawing leftovers",
+     "quote": "After thawing, the food should be used within 3 to 4 days or can be refrozen."
+    },
+    {
+     "src": "foodkeeper",
+     "row": "Leftovers, with meat, fish, poultry, or egg",
+     "quote": "Refrigerate 3-4 Days; Freeze 2-3 Months"
+    },
+    {
+     "src": "fsis_chart",
+     "row": "Leftovers",
+     "quote": "Cooked meat or poultry | 3 to 4 days | 2 to 6 months"
+    }
+   ],
+   "note": "freezer 60 = FoodKeeper leftovers 2 months, the shortest of the three."
+  }
+ }
+}
