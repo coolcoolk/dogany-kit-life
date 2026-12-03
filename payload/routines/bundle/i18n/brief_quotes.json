@@ -1,0 +1,806 @@
+{
+ "v": 1,
+ "about": "Morning weather card quote pool (KLF-60). Kit-owned: pack installs replace this file. Owner quotes go to <instance>/files/brief/quotes.local.json via kit_life.sh brief-quote-add. Each attribution was checked against the recorded source (Wikiquote sourced section, the original text, or a reputable quotation reference) through web search on 2026-11-20; text_ko <= 44 chars, author <= 10.",
+ "quotes": [
+  {
+   "text_ko": "천 리 길도 발밑에서 시작된다.",
+   "author": "노자",
+   "source": "『도덕경』 64장",
+   "strand": "general",
+   "original": "千里之行，始於足下。",
+   "verified_by": "https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step"
+  },
+  {
+   "text_ko": "남을 이기면 힘이 있는 것이고, 자신을 이기면 강한 것이다.",
+   "author": "노자",
+   "source": "『도덕경』 33장",
+   "strand": "general",
+   "original": "勝人者有力，自勝者強。",
+   "verified_by": "https://www.tingclass.net/ntes/7836/290398"
+  },
+  {
+   "text_ko": "천하의 어려운 일은 쉬운 데서, 큰일은 작은 데서 시작된다.",
+   "author": "노자",
+   "source": "『도덕경』 63장",
+   "strand": "general",
+   "original": "天下難事，必作於易；天下大事，必作於細。",
+   "verified_by": "https://www.ymaa.com/articles/2019/01/think-of-beginning-advance-gradually"
+  },
+  {
+   "text_ko": "반걸음을 쌓지 않으면 천 리에 이를 수 없다.",
+   "author": "순자",
+   "source": "『순자』 권학편",
+   "strand": "general",
+   "original": "不積跬步，無以至千里。",
+   "verified_by": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/ks4_06_text.pdf"
+  },
+  {
+   "text_ko": "새기다 멈추지 않으면 쇠와 돌에도 새길 수 있다.",
+   "author": "순자",
+   "source": "『순자』 권학편",
+   "strand": "general",
+   "original": "鍥而不舍，金石可鏤。",
+   "verified_by": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/ks4_06_text.pdf"
+  },
+  {
+   "text_ko": "아는 자는 좋아하는 자만 못하고, 좋아하는 자는 즐기는 자만 못하다.",
+   "author": "공자",
+   "source": "『논어』 옹야편 (6.20)",
+   "strand": "general",
+   "original": "知之者不如好之者，好之者不如樂之者。",
+   "verified_by": "https://ctext.org/analects/yong-ye/zh"
+  },
+  {
+   "text_ko": "잘못하고도 고치지 않는 것, 이것을 잘못이라 한다.",
+   "author": "공자",
+   "source": "『논어』 위령공편 (15.30)",
+   "strand": "general",
+   "original": "過而不改，是謂過矣。",
+   "verified_by": "https://ctext.org/analects/wei-ling-gong"
+  },
+  {
+   "text_ko": "날이 추워진 뒤에야 소나무와 잣나무가 늦게 시듦을 안다.",
+   "author": "공자",
+   "source": "『논어』 자한편 (9.28)",
+   "strand": "general",
+   "original": "歲寒，然後知松柏之後彫也。",
+   "verified_by": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D"
+  },
+  {
+   "text_ko": "우리 삶에는 끝이 있으나 앎에는 끝이 없다.",
+   "author": "장자",
+   "source": "『장자』 내편 양생주",
+   "strand": "general",
+   "original": "吾生也有涯，而知也無涯。",
+   "verified_by": "https://wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%A4%8A%E7%94%9F%E4%B8%BB"
+  },
+  {
+   "text_ko": "물이 깊게 쌓이지 않으면 큰 배를 띄울 힘이 없다.",
+   "author": "장자",
+   "source": "『장자』 내편 소요유",
+   "strand": "general",
+   "original": "且夫水之積也不厚，則其負大舟也無力。",
+   "verified_by": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90%E7%BF%BC/%E5%8D%B7%E4%B8%80"
+  },
+  {
+   "text_ko": "아홉 길을 파고도 샘에 닿지 못하면 버린 우물과 같다.",
+   "author": "맹자",
+   "source": "『맹자』 진심상편 (7A.29)",
+   "strand": "general",
+   "original": "掘井九軔而不及泉，猶為棄井也。",
+   "verified_by": "https://sacred-texts.com/cfu/menc/menc26.htm"
+  },
+  {
+   "text_ko": "근심 속에서 살고, 안락 속에서 죽는다.",
+   "author": "맹자",
+   "source": "『맹자』 고자하편 (6B.15)",
+   "strand": "general",
+   "original": "生於憂患而死於安樂也。",
+   "verified_by": "https://resources.hkedcity.net/res_files/200808/20080819171657_733499.doc"
+  },
+  {
+   "text_ko": "천 길 둑도 개미구멍 때문에 무너진다.",
+   "author": "한비자",
+   "source": "『한비자』 유로편",
+   "strand": "general",
+   "original": "千丈之堤，以螻蟻之穴潰。",
+   "verified_by": "https://www.qstheory.cn/qshyjx/2021-05/26/c_1127493787.htm"
+  },
+  {
+   "text_ko": "우리에게 시간이 적은 것이 아니라, 많이 허비하는 것이다.",
+   "author": "세네카",
+   "source": "『인생의 짧음에 관하여』 1장 3절 (c. 49)",
+   "strand": "general",
+   "original": "Non exiguum temporis habemus, sed multum perdidimus.",
+   "verified_by": "https://sententiaeantiquae.com/tag/time/page/3/"
+  },
+  {
+   "text_ko": "루킬리우스여, 모든 것은 남의 것이고 오직 시간만이 우리 것이다.",
+   "author": "세네카",
+   "source": "『루킬리우스에게 보낸 편지』 1통 3절 (c. 65)",
+   "strand": "general",
+   "original": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "verified_by": "https://www.uvm.edu/~jbailly/commentaries/letters/seneca1.html"
+  },
+  {
+   "text_ko": "좋은 사람이 어떠해야 하는지 논하지 말고, 그런 사람이 되어라.",
+   "author": "아우렐리우스",
+   "source": "『명상록』 10권 16절 (c. 170-180)",
+   "strand": "general",
+   "original": "No longer talk at all about the kind of man that a good man ought to be, but be such. (tr. George Long, 1862)",
+   "verified_by": "https://gutenberg.org/cache/epub/55317/pg55317-images.html"
+  },
+  {
+   "text_ko": "영혼은 생각에 물든다.",
+   "author": "아우렐리우스",
+   "source": "『명상록』 5권 16절 (c. 170-180)",
+   "strand": "general",
+   "original": "...for the soul is dyed by the thoughts. (tr. George Long, 1862)",
+   "verified_by": "https://lexundria.com/m_aur_med/5.16/lg"
+  },
+  {
+   "text_ko": "위대한 것은 어느 것도 갑자기 생겨나지 않는다.",
+   "author": "에픽테토스",
+   "source": "『대화록』 1권 15장 7절 (c. 108)",
+   "strand": "general",
+   "original": "No great thing is created suddenly, any more than a bunch of grapes or a fig. (tr.)",
+   "verified_by": "https://en.wikiquote.org/wiki/Epictetus"
+  },
+  {
+   "text_ko": "어떤 것은 우리에게 달려 있고, 어떤 것은 그렇지 않다.",
+   "author": "에픽테토스",
+   "source": "『엥케이리디온』 1장 (c. 125)",
+   "strand": "general",
+   "original": "Of things some are in our power, and others are not. (tr. George Long, 1877)",
+   "verified_by": "https://en.wikisource.org/wiki/Encheiridion_of_Epictetus_(George_Long)"
+  },
+  {
+   "text_ko": "우리가 두려워할 유일한 것은 두려움 그 자체입니다.",
+   "author": "프랭클린 루스벨트",
+   "source": "First Inaugural Address, 1933",
+   "strand": "general",
+   "original": "the only thing we have to fear is fear itself",
+   "verified_by": "https://en.wikisource.org/wiki/Franklin_Roosevelt%27s_First_Inaugural_Address"
+  },
+  {
+   "text_ko": "오늘 할 수 있는 일을 내일로 미루지 마라.",
+   "author": "벤저민 프랭클린",
+   "source": "The Way to Wealth (Poor Richard Improved), 1758",
+   "strand": "general",
+   "original": "Never leave that till to-morrow, which you can do to-day.",
+   "verified_by": "https://pressbooks.pub/amlit1to1865/chapter/the-way-to-wealth-1758-benjamin-franklin/"
+  },
+  {
+   "text_ko": "잘한 일이 잘한 말보다 낫다.",
+   "author": "벤저민 프랭클린",
+   "source": "Poor Richard's Almanack, 1737",
+   "strand": "general",
+   "original": "Well done is better than well said.",
+   "verified_by": "https://fi.edu/benjamin-franklin/famous-quotes"
+  },
+  {
+   "text_ko": "결코 굴복하지 마라. 결코 굴복하지 마라. 결코, 결코, 결코, 결코.",
+   "author": "윈스턴 처칠",
+   "source": "Harrow School 연설, 1941년 10월 29일",
+   "strand": "general",
+   "original": "never give in, never give in, never, never, never, never",
+   "verified_by": "https://winstonchurchill.org/1941/10/29/never-give-in/"
+  },
+  {
+   "text_ko": "의심은 배신자다. 시도를 두려워하게 해, 얻을 수 있던 것을 잃게 한다.",
+   "author": "윌리엄 셰익스피어",
+   "source": "『자에는 자로』 1막 4장 (1604)",
+   "strand": "general",
+   "original": "Our doubts are traitors, And make us lose the good we oft might win, By fearing to attempt.",
+   "verified_by": "https://shakespeare.mit.edu/measure/measure.1.4.html"
+  },
+  {
+   "text_ko": "겁쟁이는 죽기 전에 여러 번 죽지만, 용감한 자는 죽음을 한 번만 맛본다.",
+   "author": "윌리엄 셰익스피어",
+   "source": "『줄리어스 시저』 2막 2장 (1599)",
+   "strand": "general",
+   "original": "Cowards die many times before their deaths; The valiant never taste of death but once.",
+   "verified_by": "https://www.folger.edu/explore/shakespeares-works/julius-caesar/read/2/2/"
+  },
+  {
+   "text_ko": "열정 없이 이루어진 위대한 일은 없다.",
+   "author": "랠프 월도 에머슨",
+   "source": "「원(Circles)」, 『에세이 제1집』 (1841)",
+   "strand": "general",
+   "original": "Nothing great was ever achieved without enthusiasm.",
+   "verified_by": "https://www.themarginalian.org/2015/01/26/emerson-circles/"
+  },
+  {
+   "text_ko": "우리는 정의로운 일을 함으로써 정의로워진다.",
+   "author": "아리스토텔레스",
+   "source": "『니코마코스 윤리학』 2권 1장",
+   "strand": "general",
+   "original": "we become just by doing just acts (tr. W. D. Ross)",
+   "verified_by": "https://www.colorado.edu/herbst/sites/default/files/attached-files/aristotle_book_ii.pdf"
+  },
+  {
+   "text_ko": "제비 한 마리가 여름을 만들지 않으며, 하루도 그렇다.",
+   "author": "아리스토텔레스",
+   "source": "『니코마코스 윤리학』 1권 7장 (1098a)",
+   "strand": "general",
+   "original": "For one swallow does not make a summer, nor does one day (tr. W. D. Ross)",
+   "verified_by": "https://www.ellopos.net/elpenor/greek-texts/ancient-Greece/aristotle/nicomachean-ethics.asp?pg=9"
+  },
+  {
+   "text_ko": "시작한 사람은 이미 절반을 이룬 것이다.",
+   "author": "호라티우스",
+   "source": "『서간집』 1권 2편 40행 (c. 20 BC)",
+   "strand": "general",
+   "original": "Dimidium facti qui coepit habet.",
+   "verified_by": "https://wist.info/horace/32340/"
+  },
+  {
+   "text_ko": "오늘을 붙잡아라. 내일은 되도록 믿지 말고.",
+   "author": "호라티우스",
+   "source": "『송가』 1권 11편 (c. 23 BC)",
+   "strand": "general",
+   "original": "carpe diem, quam minimum credula postero",
+   "verified_by": "https://www.newworldencyclopedia.org/entry/Carpe_diem"
+  },
+  {
+   "text_ko": "물방울이 바위를 뚫고, 반지는 쓰다 보면 닳는다.",
+   "author": "오비디우스",
+   "source": "『흑해에서 보낸 편지』 4권 10편 5행 (c. AD 13-16)",
+   "strand": "general",
+   "original": "Gutta cavat lapidem, consumitur anulus usu",
+   "verified_by": "https://culture.wursten.be/a-water-drop-hollows-a-stone/"
+  },
+  {
+   "text_ko": "그들은 할 수 있다고 믿기에 할 수 있다.",
+   "author": "베르길리우스",
+   "source": "『아이네이스』 5권 231행 (c. 19 BC)",
+   "strand": "general",
+   "original": "possunt, quia posse videntur",
+   "verified_by": "https://laudatortemporisacti.blogspot.com/2023/05/confidence-gives-capacity.html"
+  },
+  {
+   "text_ko": "위대한 일은 힘이 아니라 끈기로 이루어진다.",
+   "author": "새뮤얼 존슨",
+   "source": "『라셀라스』 13장 (1759)",
+   "strand": "general",
+   "original": "Great works are performed not by strength, but perseverance.",
+   "verified_by": "https://standardebooks.org/ebooks/samuel-johnson/the-history-of-rasselas-prince-of-abyssinia/text/chapter-13"
+  },
+  {
+   "text_ko": "내가 더 멀리 보았다면, 거인들의 어깨 위에 섰기 때문이다.",
+   "author": "아이작 뉴턴",
+   "source": "로버트 훅에게 보낸 편지, 1675년 2월 5일 (신력 1676)",
+   "strand": "general",
+   "original": "If I have seen further it is by standing on the shoulders of Giants.",
+   "verified_by": "https://digitallibrary.hsp.org/Detail/objects/9792"
+  },
+  {
+   "text_ko": "사람은 자전거와 같다. 달릴 때만 균형을 잡을 수 있다.",
+   "author": "알베르트 아인슈타인",
+   "source": "아들 에두아르트에게 보낸 편지, 1930년 2월 5일",
+   "strand": "general",
+   "original": "Beim Menschen ist es wie beim Velo. Nur wenn er fährt, kann er bequem die Balance halten.",
+   "verified_by": "https://quoteinvestigator.com/2015/06/28/bicycle/"
+  },
+  {
+   "text_ko": "관찰의 세계에서 우연은 준비된 정신만을 돕는다.",
+   "author": "루이 파스퇴르",
+   "source": "두에 연설(릴 이과대학 개교), 1854년 12월 7일",
+   "strand": "general",
+   "original": "Dans les champs de l'observation le hasard ne favorise que les esprits préparés.",
+   "verified_by": "https://fr.wikisource.org/wiki/Discours_prononc%C3%A9_%C3%A0_Douai_le_7_d%C3%A9cembre_1854_%C3%A0_l'occasion_de_l'installation_solennelle_de_la_facult%C3%A9_des_lettres_de_Douai_et_de_la_facult%C3%A9_des_sciences_de_Lille"
+  },
+  {
+   "text_ko": "인생은 대담한 모험이거나, 아무것도 아니다.",
+   "author": "헬렌 켈러",
+   "source": "『열린 문(The Open Door)』 (1957)",
+   "strand": "general",
+   "original": "Life is either a daring adventure, or nothing.",
+   "verified_by": "https://quoteinvestigator.com/2014/11/21/adventure/"
+  },
+  {
+   "text_ko": "실패는 괴롭지만, 성공하려 애써 보지 않는 것은 더 나쁘다.",
+   "author": "시어도어 루스벨트",
+   "source": "\"The Strenuous Life\" 연설, 시카고, 1899년 4월 10일",
+   "strand": "general",
+   "original": "It is hard to fail, but it is worse never to have tried to succeed.",
+   "verified_by": "https://www.gutenberg.org/files/58821/58821-h/58821-h.htm"
+  },
+  {
+   "text_ko": "성찰하지 않는 삶은 살 가치가 없다.",
+   "author": "소크라테스",
+   "source": "플라톤 『소크라테스의 변론』 38a",
+   "strand": "general",
+   "original": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ",
+   "verified_by": "https://lexundria.com/plat_apol/38/j"
+  },
+  {
+   "text_ko": "분투하고, 추구하고, 찾아내되, 굴복하지 않으리.",
+   "author": "앨프리드 테니슨",
+   "source": "「율리시스」 (1842)",
+   "strand": "general",
+   "original": "To strive, to seek, to find, and not to yield.",
+   "verified_by": "https://rpo.library.utoronto.ca/poems/ulysses"
+  },
+  {
+   "text_ko": "불안은 자유의 현기증이다.",
+   "author": "쇠렌 키르케고르",
+   "source": "『불안의 개념』 (1844)",
+   "strand": "existentialism",
+   "original": "Anxiety is the dizziness of freedom.",
+   "verified_by": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard"
+  },
+  {
+   "text_ko": "삶은 뒤를 돌아볼 때 이해되지만, 살아가는 것은 앞을 향해서다.",
+   "author": "쇠렌 키르케고르",
+   "source": "『일기』 IV A 164 (1843)",
+   "strand": "existentialism",
+   "original": "Life can only be understood backwards; but it must be lived forwards.",
+   "verified_by": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard"
+  },
+  {
+   "text_ko": "무엇보다 걷고 싶은 마음을 잃지 마세요. 나는 날마다 걸으며 평안에 이릅니다.",
+   "author": "쇠렌 키르케고르",
+   "source": "헨리에테 키르케고르에게 보낸 편지 (1847년 10월경)",
+   "strand": "existentialism",
+   "original": "Above all, do not lose your desire to walk; every day I walk myself into a state of well-being. (Danish: \"Tab for Alt ikke Lysten til at gaae\")",
+   "verified_by": "https://tekster.kb.dk/text/sks-b1-txt-shoot-n36.pdf"
+  },
+  {
+   "text_ko": "나를 죽이지 못하는 것은 나를 더 강하게 만든다.",
+   "author": "프리드리히 니체",
+   "source": "『우상의 황혼』 「잠언과 화살」 8 (1888)",
+   "strand": "existentialism",
+   "original": "Was mich nicht umbringt, macht mich stärker. / What does not kill me, makes me stronger.",
+   "verified_by": "https://en.wikiquote.org/wiki/Twilight_of_the_Idols"
+  },
+  {
+   "text_ko": "삶의 '왜'를 가진 사람은 거의 어떤 '어떻게'도 견뎌 낼 수 있다.",
+   "author": "프리드리히 니체",
+   "source": "『우상의 황혼』 「잠언과 화살」 12 (1888)",
+   "strand": "existentialism",
+   "original": "If we have our own why of life, we shall get along with almost any how.",
+   "verified_by": "https://en.wikiquote.org/wiki/Twilight_of_the_Idols"
+  },
+  {
+   "text_ko": "음악이 없다면 삶은 하나의 오류일 것이다.",
+   "author": "프리드리히 니체",
+   "source": "『우상의 황혼』 「잠언과 화살」 33 (1888)",
+   "strand": "existentialism",
+   "original": "Ohne Musik wäre das Leben ein Irrthum. / Without music, life would be a mistake.",
+   "verified_by": "https://en.wikiquote.org/wiki/Twilight_of_the_Idols"
+  },
+  {
+   "text_ko": "춤추는 별을 낳으려면 자기 안에 아직 혼돈을 품고 있어야 한다.",
+   "author": "프리드리히 니체",
+   "source": "『차라투스트라는 이렇게 말했다』 서문 5 (1883)",
+   "strand": "existentialism",
+   "original": "Ich sage euch: man muß noch Chaos in sich haben, um einen tanzenden Stern gebären zu können. / I tell you: one must still have chaos in oneself to be able to give birth to a dancing star.",
+   "verified_by": "https://en.wikiquote.org/wiki/Thus_Spoke_Zarathustra"
+  },
+  {
+   "text_ko": "정상을 향한 투쟁만으로도 마음은 가득 찬다. 행복한 시시포스를 상상해야 한다.",
+   "author": "알베르 카뮈",
+   "source": "『시지프 신화』 「시지프 신화」 (1942)",
+   "strand": "existentialism",
+   "original": "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy. (La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.)",
+   "verified_by": "https://en.wikiquote.org/wiki/Albert_Camus"
+  },
+  {
+   "text_ko": "한겨울 한가운데서, 나는 내 안에 꺾이지 않는 여름이 있음을 알았다.",
+   "author": "알베르 카뮈",
+   "source": "「티파사에 돌아오다」 (1952), 『여름』 수록 (1954)",
+   "strand": "existentialism",
+   "original": "In the midst of winter, I found there was, within me, an invincible summer. (Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible.)",
+   "verified_by": "https://en.wikiquote.org/wiki/Albert_Camus"
+  },
+  {
+   "text_ko": "미래를 향한 진정한 너그러움은 현재에 모든 것을 바치는 데 있다.",
+   "author": "알베르 카뮈",
+   "source": "『반항하는 인간』 제5부 「정오의 사상」 (1951)",
+   "strand": "existentialism",
+   "original": "Real generosity toward the future consists in giving all to the present. (La vraie générosité envers l'avenir consiste à tout donner au présent.)",
+   "verified_by": "https://en.wikiquote.org/wiki/Albert_Camus"
+  },
+  {
+   "text_ko": "삶에는 미리 정해진 의미가 없다. 삶에 의미를 부여하는 것은 바로 당신이다.",
+   "author": "장폴 사르트르",
+   "source": "『실존주의는 휴머니즘이다』 (1946)",
+   "strand": "existentialism",
+   "original": "Life has no meaning a priori. … it is up to you to give it a meaning, and value is nothing else but the meaning that you choose.",
+   "verified_by": "https://en.wikiquote.org/wiki/Jean-Paul_Sartre"
+  },
+  {
+   "text_ko": "인간은 스스로 만들어 가는 것 외에 아무것도 아니다.",
+   "author": "장폴 사르트르",
+   "source": "『실존주의는 휴머니즘이다』 (1946)",
+   "strand": "existentialism",
+   "original": "Man is nothing else but that which he makes of himself.",
+   "verified_by": "https://en.wikiquote.org/wiki/Jean-Paul_Sartre"
+  },
+  {
+   "text_ko": "인간은 자유롭도록 선고받았다. 세상에 던져진 순간부터 모든 행동에 책임이 있다.",
+   "author": "장폴 사르트르",
+   "source": "『실존주의는 휴머니즘이다』 (1946)",
+   "strand": "existentialism",
+   "original": "Man is condemned to be free; because once thrown into the world, he is responsible for everything he does.",
+   "verified_by": "https://en.wikiquote.org/wiki/Jean-Paul_Sartre"
+  },
+  {
+   "text_ko": "아름다움이 세상을 구원할 것이다.",
+   "author": "표도르 도스토옙스키",
+   "source": "『백치』 제3부 5장 (1868–1869)",
+   "strand": "existentialism",
+   "original": "Beauty will save the world. (the prince says that the world will be saved by beauty)",
+   "verified_by": "https://en.wikiquote.org/wiki/Fyodor_Dostoyevsky"
+  },
+  {
+   "text_ko": "신이 지으신 모든 것을, 모래알 하나까지 사랑하라. 나뭇잎 하나까지 사랑하라.",
+   "author": "표도르 도스토옙스키",
+   "source": "『카라마조프가의 형제들』 제6편 3장 (1880)",
+   "strand": "existentialism",
+   "original": "Love all God's creation, the whole and every grain of sand in it. Love every leaf…",
+   "verified_by": "https://en.wikiquote.org/wiki/Fyodor_Dostoyevsky"
+  },
+  {
+   "text_ko": "무엇보다 자기 자신에게 거짓말하지 마십시오.",
+   "author": "표도르 도스토옙스키",
+   "source": "『카라마조프가의 형제들』 제2편 2장 (1880)",
+   "strand": "existentialism",
+   "original": "Above all, don't lie to yourself.",
+   "verified_by": "https://en.wikiquote.org/wiki/Fyodor_Dostoyevsky"
+  },
+  {
+   "text_ko": "모든 것을 빼앗겨도, 어떤 상황에서든 태도를 선택할 마지막 자유는 남는다.",
+   "author": "빅터 프랭클",
+   "source": "『죽음의 수용소에서』 제1부 (1946)",
+   "strand": "existentialism",
+   "original": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way.",
+   "verified_by": "https://en.wikiquote.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  {
+   "text_ko": "두 번째 사는 것처럼 살라. 지금 하려는 잘못을 처음에 이미 저질렀던 것처럼.",
+   "author": "빅터 프랭클",
+   "source": "『죽음의 수용소에서』 제2부 「로고테라피의 기본 개념」 (1959)",
+   "strand": "existentialism",
+   "original": "Live as if you were living for the second time and had acted as wrongly the first time as you are about to act now.",
+   "verified_by": "https://en.wikiquote.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  {
+   "text_ko": "어떤 의미에서 고통은 의미를 찾는 순간 고통이기를 멈춘다.",
+   "author": "빅터 프랭클",
+   "source": "『죽음의 수용소에서』 제2부 「로고테라피의 기본 개념」 (1959)",
+   "strand": "existentialism",
+   "original": "In some way, suffering ceases to be suffering at the moment it finds a meaning, such as the meaning of a sacrifice.",
+   "verified_by": "https://en.wikiquote.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  {
+   "text_ko": "마음속 풀리지 않은 모든 것에 인내하고, 질문 그 자체를 사랑하려 애쓰세요.",
+   "author": "라이너 마리아 릴케",
+   "source": "『젊은 시인에게 보내는 편지』 넷째 편지 (1903)",
+   "strand": "existentialism",
+   "original": "Be patient toward all that is unsolved in your heart and try to love the questions themselves.",
+   "verified_by": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke"
+  },
+  {
+   "text_ko": "지금은 질문을 살아가세요. 언젠가 자신도 모르게 답 속에 살고 있을 거예요.",
+   "author": "라이너 마리아 릴케",
+   "source": "『젊은 시인에게 보내는 편지』 넷째 편지 (1903)",
+   "strand": "existentialism",
+   "original": "Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer.",
+   "verified_by": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke"
+  },
+  {
+   "text_ko": "어쩌면 삶의 모든 용은 우리가 아름답고 용감해지길 기다리는 공주인지도 모른다.",
+   "author": "라이너 마리아 릴케",
+   "source": "『젊은 시인에게 보내는 편지』 여덟째 편지 (1904)",
+   "strand": "existentialism",
+   "original": "Perhaps all the dragons of our lives are princesses who are only waiting to see us once beautiful and brave.",
+   "verified_by": "https://www.ellopos.net/education/rilke-letter-young-poet.asp?pg=11"
+  },
+  {
+   "text_ko": "어려운 것을 붙들며 살면, 지금 가장 낯선 것이 가장 믿음직한 것이 될 겁니다.",
+   "author": "라이너 마리아 릴케",
+   "source": "『젊은 시인에게 보내는 편지』 여덟째 편지 (1904)",
+   "strand": "existentialism",
+   "original": "If only we arrange our life according to that principle which counsels us that we must always hold to the difficult, then that which now still seems to us the most alien will become what we most trust and find most faithful.",
+   "verified_by": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke"
+  },
+  {
+   "text_ko": "마음은 이성이 알지 못하는 자기만의 이유를 가지고 있다.",
+   "author": "블레즈 파스칼",
+   "source": "『팡세』 277 (브랑슈비크 번호, 1670)",
+   "strand": "existentialism",
+   "original": "Le cœur a ses raisons, que la raison ne connaît point. / The heart has its reasons, which reason does not know.",
+   "verified_by": "https://en.wikiquote.org/wiki/Pens%C3%A9es"
+  },
+  {
+   "text_ko": "인간은 자연에서 가장 연약한 갈대일 뿐이다. 그러나 생각하는 갈대다.",
+   "author": "블레즈 파스칼",
+   "source": "『팡세』 347 (브랑슈비크 번호, 1670)",
+   "strand": "existentialism",
+   "original": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+   "verified_by": "https://en.wikiquote.org/wiki/Pens%C3%A9es"
+  },
+  {
+   "text_ko": "인간의 모든 불행은 단 하나, 방 안에 조용히 머물 줄 모른다는 데서 비롯된다.",
+   "author": "블레즈 파스칼",
+   "source": "『팡세』 139 (브랑슈비크 번호, 1670)",
+   "strand": "existentialism",
+   "original": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+   "verified_by": "https://en.wikiquote.org/wiki/Pens%C3%A9es"
+  },
+  {
+   "text_ko": "책은 우리 안의 얼어붙은 바다를 깨는 도끼여야 한다.",
+   "author": "프란츠 카프카",
+   "source": "오스카 폴락에게 보낸 편지 (1904년 1월 27일)",
+   "strand": "existentialism",
+   "original": "A book must be the axe for the frozen sea inside us. (Ein Buch muß die Axt sein für das gefrorene Meer in uns.)",
+   "verified_by": "https://en.wikiquote.org/wiki/Franz_Kafka"
+  },
+  {
+   "text_ko": "어느 지점부터는 더 이상 돌아갈 길이 없다. 바로 그 지점에 이르러야 한다.",
+   "author": "프란츠 카프카",
+   "source": "「취라우 잠언」 5 (1917–1918)",
+   "strand": "existentialism",
+   "original": "From a certain point onward there is no longer any turning back. That is the point that must be reached. (Von einem gewissen Punkt an gibt es keine Rückkehr mehr. Dieser Punkt ist zu erreichen.)",
+   "verified_by": "https://en.wikiquote.org/wiki/The_Z%C3%BCrau_Aphorisms"
+  },
+  {
+   "text_ko": "철학한다는 것은 길 위에 있는 것이다. 모든 답은 새로운 물음이 된다.",
+   "author": "카를 야스퍼스",
+   "source": "『철학 입문(지혜에의 길)』 제1장 (1950)",
+   "strand": "existentialism",
+   "original": "Philosophy means to be on the way. … every answer becomes a new question.",
+   "verified_by": "https://en.wikiquote.org/wiki/Karl_Jaspers"
+  },
+  {
+   "text_ko": "언어는 존재의 집이다.",
+   "author": "마르틴 하이데거",
+   "source": "「휴머니즘에 관한 편지」 (1947)",
+   "strand": "existentialism",
+   "original": "Die Sprache ist das Haus des Seins. / Language is the house of the truth of Being.",
+   "verified_by": "https://en.wikiquote.org/wiki/Martin_Heidegger"
+  },
+  {
+   "text_ko": "마음이 모든 것에 앞선다. 맑은 마음으로 행하면 행복이 그림자처럼 따른다.",
+   "author": "붓다",
+   "source": "『법구경』 2 (쌍품 Yamakavagga)",
+   "strand": "buddhism",
+   "original": "Mind precedes all mental states. Mind is their chief; they are all mind-wrought. If with a pure mind a person speaks or acts, happiness follows him like his never-departing shadow. (tr. Buddharakkhita)",
+   "verified_by": "https://accesstoinsight.org/tipitaka/kn/dhp/dhp.01.budd.html"
+  },
+  {
+   "text_ko": "미움은 미움으로 그치지 않는다. 미워하지 않음으로써만 그친다.",
+   "author": "붓다",
+   "source": "『법구경』 5 (쌍품)",
+   "strand": "buddhism",
+   "original": "Hatred is never appeased by hatred in this world. By non-hatred alone is hatred appeased. This is a law eternal. (Pali: na hi verena verāni sammantīdha kudācanaṃ, averena ca sammanti, esa dhammo sanantano)",
+   "verified_by": "https://accesstoinsight.org/tipitaka/kn/dhp/dhp.01.budd.html"
+  },
+  {
+   "text_ko": "깨어 있음은 죽음 없는 곳으로 가는 길이요, 방일함은 죽음으로 가는 길이다.",
+   "author": "붓다",
+   "source": "『법구경』 21 (불방일품 Appamādavagga)",
+   "strand": "buddhism",
+   "original": "Heedfulness is the path to the Deathless. Heedlessness is the path to death. The heedful die not. The heedless are as if dead already. (tr. Buddharakkhita)",
+   "verified_by": "https://accesstoinsight.org/tipitaka/kn/dhp/dhp.02.budd.html"
+  },
+  {
+   "text_ko": "바위가 폭풍에 흔들리지 않듯, 지혜로운 이는 칭찬과 비난에 흔들리지 않는다.",
+   "author": "붓다",
+   "source": "『법구경』 81 (현명한 이의 품 Paṇḍitavagga)",
+   "strand": "buddhism",
+   "original": "Just as a solid rock is not shaken by the storm, even so the wise are not affected by praise or blame. (tr. Buddharakkhita)",
+   "verified_by": "https://vipassana.com/canon/khuddaka/dhp1/6.html"
+  },
+  {
+   "text_ko": "쓸모없는 말 천 마디보다, 듣고 평온해지는 한마디 말이 낫다.",
+   "author": "붓다",
+   "source": "『법구경』 100 (천품 Sahassavagga)",
+   "strand": "buddhism",
+   "original": "Better than a thousand useless words is one useful word, hearing which one attains peace. (tr. Buddharakkhita)",
+   "verified_by": "https://vipassana.com/canon/khuddaka/dhp1/8.html"
+  },
+  {
+   "text_ko": "전장에서 백만 대군을 이기기보다 자기 하나를 이기는 이가 참된 승자다.",
+   "author": "붓다",
+   "source": "『법구경』 103 (천품)",
+   "strand": "buddhism",
+   "original": "Though one may conquer a thousand times a thousand men in battle, yet he indeed is the noblest victor who conquers himself. (tr. Buddharakkhita)",
+   "verified_by": "https://www.buddhismtoday.com/english/texts/khuddaka/dhp1/8.html"
+  },
+  {
+   "text_ko": "작은 선도 가벼이 여기지 마라. 물방울이 모여 물동이를 채운다.",
+   "author": "붓다",
+   "source": "『법구경』 122 (악품 Pāpavagga)",
+   "strand": "buddhism",
+   "original": "Think not lightly of good, saying, 'It will not come to me.' Drop by drop is the water pot filled. Likewise, the wise man, gathering it little by little, fills himself with good. (tr. Buddharakkhita)",
+   "verified_by": "https://www.accesstoinsight.org/ati/tipitaka/kn/dhp/dhp.09.budd.html"
+  },
+  {
+   "text_ko": "자기야말로 자기의 의지처다. 그 밖에 누가 의지처가 되겠는가.",
+   "author": "붓다",
+   "source": "『법구경』 160 (자기품 Attavagga)",
+   "strand": "buddhism",
+   "original": "One truly is the protector of oneself; who else could the protector be? With oneself fully controlled, one gains a mastery that is hard to gain. (tr. Buddharakkhita)",
+   "verified_by": "https://vipassana.com/canon/khuddaka/dhp1/12.html"
+  },
+  {
+   "text_ko": "악을 짓지 말고 선을 행하며 마음을 맑혀라. 이것이 부처님들의 가르침이다.",
+   "author": "붓다",
+   "source": "『법구경』 183 (불타품 Buddhavagga)",
+   "strand": "buddhism",
+   "original": "Sabbapāpassa akaraṇaṃ, kusalassa upasampadā, sacittapariyodapanaṃ, etaṃ buddhāna sāsanaṃ. — To avoid all evil, to cultivate good, and to cleanse one's mind — this is the teaching of the Buddhas. (tr. Buddharakkhita)",
+   "verified_by": "https://accesstoinsight.org/lib/authors/bodhi/bl129.html"
+  },
+  {
+   "text_ko": "건강은 가장 큰 이익이요, 만족은 가장 큰 재산이다.",
+   "author": "붓다",
+   "source": "『법구경』 204 (행복품 Sukhavagga)",
+   "strand": "buddhism",
+   "original": "Health is the most precious gain and contentment the greatest wealth. A trustworthy person is the best kinsman, Nibbana the highest bliss. (tr. Buddharakkhita)",
+   "verified_by": "https://vipassana.com/canon/khuddaka/dhp1/15.html"
+  },
+  {
+   "text_ko": "성냄은 성내지 않음으로, 악은 선으로, 인색은 베풂으로, 거짓은 진실로 이겨라.",
+   "author": "붓다",
+   "source": "『법구경』 223 (분노품 Kodhavagga)",
+   "strand": "buddhism",
+   "original": "Overcome the angry by non-anger; overcome the wicked by goodness; overcome the miser by generosity; overcome the liar by truth. (tr. Buddharakkhita)",
+   "verified_by": "https://vipassana.com/canon/khuddaka/dhp1/17.html"
+  },
+  {
+   "text_ko": "지어진 모든 것은 무상하다. 지혜로 이를 보면 괴로움에서 벗어난다.",
+   "author": "붓다",
+   "source": "『법구경』 277 (도품 Maggavagga)",
+   "strand": "buddhism",
+   "original": "\"All conditioned things are impermanent\" — when one sees this with wisdom, one turns away from suffering. This is the path to purification. (tr. Buddharakkhita)",
+   "verified_by": "https://accesstoinsight.org/tipitaka/kn/dhp/dhp.20.budd.html"
+  },
+  {
+   "text_ko": "지난 일을 좇지 말고 오지 않은 일을 바라지 마라. 지금을 똑똑히 보라.",
+   "author": "붓다",
+   "source": "『맛지마 니까야』 131 「한밤의 슬기로운 자 경(Bhaddekaratta Sutta)」",
+   "strand": "buddhism",
+   "original": "Atītaṃ nānvāgameyya, nappaṭikaṅkhe anāgataṃ… paccuppannañca yo dhammaṃ tattha tattha vipassati. — Let not a person revive the past, or on the future build his hopes… whatever is present he clearly sees. (tr. Ñāṇananda)",
+   "verified_by": "https://www.accesstoinsight.org/tipitaka/mn/mn.131.nana.html"
+  },
+  {
+   "text_ko": "어머니가 목숨 걸고 외아들을 지키듯, 모든 생명을 향해 한량없는 마음을 키워라.",
+   "author": "붓다",
+   "source": "『숫타니파타』 1.8 「자애경(Karaṇīya Mettā Sutta)」",
+   "strand": "buddhism",
+   "original": "Even as a mother protects with her life her child, her only child, so with a boundless heart should one cherish all living beings. (Amaravati Sangha tr.)",
+   "verified_by": "https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.amar.html"
+  },
+  {
+   "text_ko": "자신을 섬으로 삼고, 자신을 의지처로 삼아라. 다른 것에 의지하지 마라.",
+   "author": "붓다",
+   "source": "『디가 니까야』 16 「대반열반경(Mahāparinibbāna Sutta)」 2장",
+   "strand": "buddhism",
+   "original": "Attadīpā viharatha attasaraṇā anaññasaraṇā. — Be islands unto yourselves, refuges unto yourselves, seeking no external refuge. (tr. Vajira & Story)",
+   "verified_by": "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+  },
+  {
+   "text_ko": "좋은 벗과 함께하는 것은 수행의 절반이 아니라 전부다.",
+   "author": "붓다",
+   "source": "『상윳따 니까야』 45.2 「절반 경(Upaḍḍha Sutta)」",
+   "strand": "buddhism",
+   "original": "Having admirable people as friends, companions, & colleagues is actually the whole of the holy life. (tr. Thanissaro; older ed.: 'admirable friendship, admirable companionship, admirable camaraderie')",
+   "verified_by": "https://accesstoinsight.org/tipitaka/sn/sn45/sn45.002.than.html"
+  },
+  {
+   "text_ko": "어디서든 주인이 되면, 서 있는 곳이 모두 참되다.",
+   "author": "임제",
+   "source": "『임제록(臨濟錄)』 시중(示衆), T47 No.1985",
+   "strand": "buddhism",
+   "original": "隨處作主，立處皆真。",
+   "verified_by": "https://ntireader.org/analysis/taisho/t1985_01_analysis.html"
+  },
+  {
+   "text_ko": "본래 한 물건도 없는데 어디에 티끌이 앉으랴.",
+   "author": "혜능",
+   "source": "『육조단경(六祖壇經)』 행유품(行由品), 종보본(1291)",
+   "strand": "buddhism",
+   "original": "菩提本無樹，明鏡亦非臺。本來無一物，何處惹塵埃。",
+   "verified_by": "https://6laws.net/99life/lawbook/六祖壇經.htm"
+  },
+  {
+   "text_ko": "날마다 좋은 날이다.",
+   "author": "운문",
+   "source": "『벽암록(碧巖錄)』 제6칙 (원출처 『운문광록』, T48 No.2003)",
+   "strand": "buddhism",
+   "original": "日日是好日。",
+   "verified_by": "https://web.ntnu.edu.tw/~t21015/Z-prs-6.doc"
+  },
+  {
+   "text_ko": "평상의 마음이 곧 도다.",
+   "author": "남전",
+   "source": "『무문관(無門關)』 제19칙 「평상시도(平常是道)」, 1228",
+   "strand": "buddhism",
+   "original": "平常心是道。（趙州問南泉：如何是道？泉云：平常心是道。）",
+   "verified_by": "https://president.jp/articles/-/121489"
+  },
+  {
+   "text_ko": "하루 일하지 않으면 하루 먹지 않는다.",
+   "author": "백장",
+   "source": "『오등회원(五燈會元)』 권3 백장회해장",
+   "strand": "buddhism",
+   "original": "一日不作，一日不食。",
+   "verified_by": "https://i.ifeng.com/c/8slc70UjTGd"
+  },
+  {
+   "text_ko": "불도를 배움은 자기를 배우는 것, 자기를 배움은 자기를 잊는 것이다.",
+   "author": "도겐",
+   "source": "『정법안장(正法眼藏)』 「현성공안(現成公案)」, 1233",
+   "strand": "buddhism",
+   "original": "仏道をならふといふは、自己をならふなり。自己をならふといふは、自己をわするるなり。",
+   "verified_by": "https://www.sotozen.com/eng/library/shobogenzo/pdf/vol1_1.pdf"
+  },
+  {
+   "text_ko": "땅에서 넘어진 사람은 땅을 짚고 일어난다. 땅을 떠나 일어설 수는 없다.",
+   "author": "지눌",
+   "source": "『권수정혜결사문(勸修定慧結社文)』 서두, 1190",
+   "strand": "buddhism",
+   "original": "人因地而倒者，因地而起，離地求起，無有是處也。",
+   "verified_by": "https://thewiki.kr/w/지눌"
+  },
+  {
+   "text_ko": "차를 천천히, 경건하게 마셔라. 오직 지금 이 순간만이 삶이다.",
+   "author": "틱낫한",
+   "source": "『The Miracle of Mindfulness(마음에는 평화 얼굴에는 미소)』 1975 (Wikiquote는 1999년판 인용)",
+   "strand": "buddhism",
+   "original": "Drink your tea slowly and reverently, as if it is the axis on which the whole earth revolves… Live the actual moment. Only this actual moment is life.",
+   "verified_by": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+  },
+  {
+   "text_ko": "진짜 기적은 물 위를 걷는 것이 아니라 땅 위를 걷는 것이다.",
+   "author": "틱낫한",
+   "source": "『The Miracle of Mindfulness』 1975 (Wikiquote는 1999년판 인용)",
+   "strand": "buddhism",
+   "original": "I think the real miracle is not to walk either on water or in thin air, but to walk on earth. Every day we are engaged in a miracle which we don't even recognize.",
+   "verified_by": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+  },
+  {
+   "text_ko": "우리가 일상에서 미소 짓고 평화로울 수 있다면, 모두가 그 덕을 본다.",
+   "author": "틱낫한",
+   "source": "『Peace Is Every Step(평화로움)』 1991",
+   "strand": "buddhism",
+   "original": "If in our daily life we can smile, if we can be peaceful and happy, not only we, but everyone will profit from it.",
+   "verified_by": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+  },
+  {
+   "text_ko": "지금 이 순간에 머물러, 내가 여기 지금 있음을 알아차리는 것.",
+   "author": "틱낫한",
+   "source": "『Being Peace』 1987",
+   "strand": "buddhism",
+   "original": "The technique, if we have to speak of a technique, is to be in the present moment, to be aware that we are here and now.",
+   "verified_by": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+  },
+  {
+   "text_ko": "초심자의 마음에는 많은 가능성이 있지만, 전문가의 마음에는 가능성이 거의 없다.",
+   "author": "스즈키 슌류",
+   "source": "『Zen Mind, Beginner's Mind(선심초심)』 프롤로그, 1970",
+   "strand": "buddhism",
+   "original": "In the beginner's mind there are many possibilities, but in the expert's there are few.",
+   "verified_by": "https://en.wikiquote.org/wiki/Shunryu_Suzuki"
+  },
+  {
+   "text_ko": "조금 내려놓으면 조금 평화롭고, 다 내려놓으면 완전한 평화와 자유를 안다.",
+   "author": "아잔 차",
+   "source": "『A Still Forest Pool』 1985; 『The Collected Teachings of Ajahn Chah』 2011",
+   "strand": "buddhism",
+   "original": "If you let go a little, you will have a little peace. If you let go a lot, you will have a lot of peace. If you let go completely, you will know complete peace and freedom.",
+   "verified_by": "https://www.abhayagiri.org/media/discs/2015WinterRetreat/Sources/Chah_The_Collected_Teachings_of_Ajahn_Chah.pdf"
+  },
+  {
+   "text_ko": "나의 참된 종교는 친절이다.",
+   "author": "달라이 라마",
+   "source": "『Kindness, Clarity, and Insight』 1984",
+   "strand": "buddhism",
+   "original": "My true religion is Kindness.",
+   "verified_by": "https://en.wikiquote.org/wiki/Tenzin_Gyatso,_14th_Dalai_Lama"
+  }
+ ]
+}
