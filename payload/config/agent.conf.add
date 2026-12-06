@@ -1,0 +1,2 @@
+# Framework section tap for the day pin's buttons (wb:lifeday:<verb>:<id>).
+WB_TAP_COMMAND_LIFEDAY='["routines/bundle/day-tap.sh"]'

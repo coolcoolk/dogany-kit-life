@@ -1,0 +1,564 @@
+{
+  "id": "kit_life",
+  "name_en": "Lifekit",
+  "name_ko": "라이프킷",
+  "kind": "kit",
+  "provides_kit": "kit_life",
+  "base_units": {
+    "primary_unit": "timeblock",
+    "resource_units": [
+      {
+        "key": "time",
+        "unit": "timeblock",
+        "table": "timeblock"
+      },
+      {
+        "key": "place",
+        "unit": "place",
+        "table": "place"
+      },
+      {
+        "key": "person",
+        "unit": "person",
+        "table": "persons"
+      },
+      {
+        "key": "money",
+        "unit": "entry",
+        "table": "spend_entry"
+      },
+      {
+        "key": "body",
+        "unit": "metric",
+        "table": "metric_log"
+      }
+    ]
+  },
+  "modules": [
+    "module_meal",
+    "module_episode",
+    "module_person",
+    "module_goal",
+    "module_routine",
+    "module_workout",
+    "module_health",
+    "module_schedule",
+    "module_place",
+    "module_brief",
+    "module_core",
+    "module_ledger",
+    "module_shopping",
+    "module_dining",
+    "module_outing",
+    "module_admin",
+    "module_work",
+    "module_transport",
+    "module_invest",
+    "module_business"
+  ],
+  "module_versions": {
+    "module_meal": "0.2.22",
+    "module_episode": "0.2.4",
+    "module_person": "0.3.5",
+    "module_goal": "0.2.12",
+    "module_routine": "0.2.15",
+    "module_workout": "0.1.7",
+    "module_health": "0.2.7",
+    "module_schedule": "0.2.47",
+    "module_place": "0.2.11",
+    "module_brief": "0.2.30",
+    "module_core": "0.2.25",
+    "module_ledger": "0.7.33",
+    "module_shopping": "0.2.12",
+    "module_dining": "0.1.5",
+    "module_outing": "0.2.3",
+    "module_admin": "0.1.0",
+    "module_work": "0.1.0",
+    "module_transport": "0.1.0",
+    "module_invest": "0.1.0",
+    "module_business": "0.1.0"
+  },
+  "skills": [
+    {
+      "name": "photo-link",
+      "sharing_mode": "own",
+      "module": "module_core"
+    },
+    {
+      "name": "episode-setup",
+      "sharing_mode": "own",
+      "module": "module_episode"
+    },
+    {
+      "name": "episode-session",
+      "sharing_mode": "own",
+      "module": "module_episode"
+    },
+    {
+      "name": "episode-log",
+      "sharing_mode": "own",
+      "module": "module_episode"
+    },
+    {
+      "name": "meal-log",
+      "sharing_mode": "own",
+      "module": "module_meal"
+    },
+    {
+      "name": "brief-session",
+      "sharing_mode": "own",
+      "module": "module_brief"
+    },
+    {
+      "name": "place-view",
+      "sharing_mode": "own",
+      "module": "module_place"
+    },
+    {
+      "name": "schedule-log",
+      "sharing_mode": "own",
+      "module": "module_schedule"
+    },
+    {
+      "name": "place-manage",
+      "sharing_mode": "own",
+      "module": "module_place"
+    },
+    {
+      "name": "routine-manage",
+      "sharing_mode": "own",
+      "module": "module_routine"
+    },
+    {
+      "name": "ledger-view",
+      "sharing_mode": "own",
+      "module": "module_ledger"
+    },
+    {
+      "name": "ledger-log",
+      "sharing_mode": "own",
+      "module": "module_ledger"
+    },
+    {
+      "name": "ledger-session",
+      "sharing_mode": "own",
+      "module": "module_ledger"
+    },
+    {
+      "name": "ledger-setup",
+      "sharing_mode": "own",
+      "module": "module_ledger"
+    },
+    {
+      "name": "person-manage",
+      "sharing_mode": "own",
+      "module": "module_person"
+    },
+    {
+      "name": "person-session",
+      "sharing_mode": "own",
+      "module": "module_person"
+    },
+    {
+      "name": "goal-session",
+      "sharing_mode": "own",
+      "module": "module_goal"
+    },
+    {
+      "name": "core-setup",
+      "sharing_mode": "own",
+      "module": "module_core"
+    },
+    {
+      "name": "core-log",
+      "sharing_mode": "own",
+      "module": "module_core"
+    },
+    {
+      "name": "brief-setup",
+      "sharing_mode": "own",
+      "module": "module_brief"
+    },
+    {
+      "name": "health-log",
+      "sharing_mode": "own",
+      "module": "module_health"
+    },
+    {
+      "name": "workout-log",
+      "sharing_mode": "own",
+      "module": "module_workout"
+    },
+    {
+      "name": "shopping-session",
+      "sharing_mode": "own",
+      "module": "module_shopping"
+    },
+    {
+      "name": "shopping-log",
+      "sharing_mode": "own",
+      "module": "module_shopping"
+    },
+    {
+      "name": "dining-session",
+      "sharing_mode": "own",
+      "module": "module_dining"
+    },
+    {
+      "name": "outing-session",
+      "sharing_mode": "own",
+      "module": "module_outing"
+    }
+  ],
+  "handover_brief_verb": "handover-brief",
+  "vocab_verb": "vocab",
+  "pack_version": "2.47.21",
+  "contract_version": 1,
+  "expected_user_version": 124,
+  "requires_framework": ">=2.7.0",
+  "payload_root": "payload",
+  "post_install": [
+    "routines/bundle/satiety-import.sh",
+    "routines/bundle/post-install-carry.sh",
+    "database/seed_labels.py",
+    "routines/bundle/mirror-poll-ctl.py",
+    "routines/bundle/agent-block-retire.py",
+    "routines/bundle/body-brief-refresh.py --install"
+  ],
+  "pre_migrate": [
+    "database/kit_life.sh backup run --force"
+  ],
+  "hooks": [
+    {
+      "event": "PostToolUse",
+      "script": "routines/bundle/mirror-poll-ctl.py",
+      "timeout": 120
+    },
+    {
+      "event": "PostToolUse",
+      "script": "routines/bundle/capture-silence.py",
+      "timeout": 10
+    },
+    {
+      "event": "PostToolUse",
+      "script": "routines/bundle/body-brief-refresh.py",
+      "timeout": 10
+    },
+    {
+      "event": "SessionStart",
+      "script": "routines/bundle/mirror-poll-ctl.py",
+      "timeout": 120
+    },
+    {
+      "event": "SessionStart",
+      "script": "routines/bundle/ledger-session-start.py"
+    },
+    {
+      "event": "SessionStart",
+      "script": "routines/bundle/body-brief-refresh.py",
+      "timeout": 10
+    },
+    {
+      "event": "UserPromptSubmit",
+      "script": "routines/bundle/start-tap-context.py"
+    },
+    {
+      "event": "UserPromptSubmit",
+      "script": "routines/bundle/weekly-start-stamp.py"
+    },
+    {
+      "event": "UserPromptSubmit",
+      "script": "routines/bundle/photo-turn-gate.py",
+      "timeout": 30
+    },
+    {
+      "event": "UserPromptSubmit",
+      "script": "routines/bundle/ingest-link-context.py",
+      "timeout": 10
+    },
+    {
+      "event": "UserPromptSubmit",
+      "script": "routines/bundle/contract-context.py"
+    },
+    {
+      "event": "Stop",
+      "script": "routines/bundle/weekly-brief-after-turn.py",
+      "timeout": 150
+    }
+  ],
+  "deploy_owner": "kit_life-maintainer",
+  "status": "published",
+  "terms": "config/terms.json",
+  "record_providers": {
+    "types": [
+      "photo_note",
+      "photo_results_sent"
+    ],
+    "executable": "database/record_provider.py"
+  },
+  "base_contract": {
+    "version": 1,
+    "targets": [
+      {
+        "id": "life-record",
+        "cues": {
+          "en": [
+            "i ate",
+            "i bought",
+            "i paid",
+            "i went to",
+            "i met",
+            "i finished",
+            "log this",
+            "record this",
+            "save this",
+            "original text",
+            "raw card",
+            "backup",
+            "restore"
+          ],
+          "ko": [
+            "먹었",
+            "마셨",
+            "샀어",
+            "샀다",
+            "샀음",
+            "샀네",
+            "결제했",
+            "구매했",
+            "다녀왔",
+            "갔다 왔",
+            "갔다왔",
+            "만났",
+            "끝냈",
+            "마쳤",
+            "기록해",
+            "저장해",
+            "원문",
+            "백업",
+            "복원"
+          ]
+        }
+      },
+      {
+        "id": "life-meal",
+        "unit_ref": "body",
+        "cues": {
+          "en": [
+            "breakfast",
+            "lunch",
+            "dinner",
+            "snack",
+            "meal",
+            "calories"
+          ],
+          "ko": [
+            "먹었",
+            "먹음",
+            "먹고",
+            "아침",
+            "점심",
+            "저녁",
+            "간식",
+            "식사",
+            "배불",
+            "배고",
+            "칼로리",
+            "야식"
+          ]
+        }
+      },
+      {
+        "id": "life-schedule",
+        "unit_ref": "time",
+        "cues": {
+          "en": [
+            "schedule",
+            "calendar",
+            "appointment",
+            "tomorrow",
+            "yesterday",
+            "remote day",
+            "office day",
+            "where am i"
+          ],
+          "ko": [
+            "일정",
+            "약속",
+            "스케줄",
+            "캘린더",
+            "내일",
+            "어제",
+            "오늘 뭐",
+            "재택",
+            "출근",
+            "퇴근",
+            "회의",
+            "어디야",
+            "어디 있"
+          ]
+        }
+      },
+      {
+        "id": "life-condition",
+        "unit_ref": "time",
+        "cues": {
+          "en": [
+            "hangover",
+            "caught a cold",
+            "feel sick",
+            "no sleep",
+            "sudden trip",
+            "family emergency"
+          ],
+          "ko": [
+            "숙취",
+            "감기",
+            "몸살",
+            "아파",
+            "아프",
+            "못 잤",
+            "잠을 못",
+            "밤샜",
+            "갑자기",
+            "급하게",
+            "급한 일",
+            "집안일",
+            "열이"
+          ]
+        }
+      },
+      {
+        "id": "life-body",
+        "unit_ref": "body",
+        "cues": {
+          "en": [
+            "my body",
+            "injury",
+            "injured",
+            "pain",
+            "knee",
+            "shoulder",
+            "back pain",
+            "ankle",
+            "workout",
+            "exercise",
+            "gym",
+            "body fat",
+            "my weight",
+            "stretching",
+            "running shoes"
+          ],
+          "ko": [
+            "몸이",
+            "몸상태",
+            "부상",
+            "통증",
+            "다쳤",
+            "무릎",
+            "어깨",
+            "허리",
+            "발목",
+            "족저",
+            "운동",
+            "헬스",
+            "체중",
+            "몸무게",
+            "체지방",
+            "근육",
+            "스트레칭",
+            "운동화",
+            "러닝"
+          ]
+        }
+      },
+      {
+        "id": "life-outing",
+        "unit_ref": "place",
+        "cues": {
+          "en": [
+            "day out",
+            "outing",
+            "day course",
+            "date course",
+            "where should we go"
+          ],
+          "ko": [
+            "나들이",
+            "데이트 코스",
+            "코스 짜",
+            "놀러",
+            "어디 갈까",
+            "외출",
+            "주말에 갈"
+          ]
+        }
+      }
+    ],
+    "providers": {
+      "body-brief": {
+        "adapter": "database/body_brief_provider.py",
+        "operations": [
+          "lookup"
+        ],
+        "protocol": 1
+      }
+    },
+    "bindings": [
+      {
+        "slot": "constraint",
+        "target": "life-body",
+        "mode": "reference",
+        "ownership": "kit",
+        "provider": "body-brief"
+      }
+    ],
+    "sources": [
+      {
+        "id": "record",
+        "kind": "module",
+        "target": "life-record",
+        "path": "service/kit_life/turn/record.md"
+      },
+      {
+        "id": "meal",
+        "kind": "module",
+        "target": "life-meal",
+        "path": "service/kit_life/turn/meal.md"
+      },
+      {
+        "id": "schedule",
+        "kind": "module",
+        "target": "life-schedule",
+        "path": "service/kit_life/turn/schedule.md"
+      },
+      {
+        "id": "condition",
+        "kind": "module",
+        "target": "life-condition",
+        "path": "service/kit_life/turn/condition.md"
+      },
+      {
+        "id": "body",
+        "kind": "module",
+        "target": "life-body",
+        "path": "service/kit_life/turn/body.md"
+      },
+      {
+        "id": "body-brief",
+        "kind": "kit",
+        "target": "life-body",
+        "slots": [
+          "constraint"
+        ],
+        "path": "database/kit_life.turn-body-brief.md"
+      },
+      {
+        "id": "outing",
+        "kind": "module",
+        "target": "life-outing",
+        "path": "service/kit_life/turn/outing.md"
+      }
+    ]
+  }
+}
