@@ -1,0 +1,242 @@
+{
+  "schema": "ingredient_weights/1",
+  "source": "Public reference averages (MFDS/RDA Korean food composition table edible portions, USDA FoodData Central household measures). Estimates for common ingredients, not product labels; the owner's own remembered value always wins.",
+  "units": {
+    "piece": [
+      "piece",
+      "pieces",
+      "pc",
+      "pcs",
+      "ea",
+      "개"
+    ],
+    "clove": [
+      "clove",
+      "cloves",
+      "톨",
+      "쪽"
+    ],
+    "tbsp": [
+      "tbsp",
+      "tablespoon",
+      "tablespoons",
+      "큰술"
+    ],
+    "tsp": [
+      "tsp",
+      "teaspoon",
+      "teaspoons",
+      "작은술"
+    ],
+    "cup": [
+      "cup",
+      "cups",
+      "컵"
+    ]
+  },
+  "estimate_line": {
+    "ko": "{name} 1{unit}{topic} 보통 크기 {grams}g으로 넣었어요 (추정). 다르면 말씀해 주세요.",
+    "en": "One {unit} of {name} was entered at a typical size of {grams}g (estimate). Tell me if it differs."
+  },
+  "foods": [
+    {
+      "names": [
+        "onion",
+        "양파"
+      ],
+      "piece": 200
+    },
+    {
+      "names": [
+        "egg",
+        "계란",
+        "늬걀"
+      ],
+      "piece": 50
+    },
+    {
+      "names": [
+        "potato",
+        "감자"
+      ],
+      "piece": 150
+    },
+    {
+      "names": [
+        "sweet potato",
+        "고구마"
+      ],
+      "piece": 200
+    },
+    {
+      "names": [
+        "carrot",
+        "당근"
+      ],
+      "piece": 150
+    },
+    {
+      "names": [
+        "garlic",
+        "마늘",
+        "다진 마늘"
+      ],
+      "clove": 5,
+      "piece": 5,
+      "tbsp": 10,
+      "tsp": 3.3
+    },
+    {
+      "names": [
+        "tomato",
+        "토마토"
+      ],
+      "piece": 150
+    },
+    {
+      "names": [
+        "cucumber",
+        "오이"
+      ],
+      "piece": 200
+    },
+    {
+      "names": [
+        "zucchini",
+        "호박"
+      ],
+      "piece": 250
+    },
+    {
+      "names": [
+        "bell pepper",
+        "파프리카"
+      ],
+      "piece": 150
+    },
+    {
+      "names": [
+        "lemon",
+        "레몬"
+      ],
+      "piece": 80
+    },
+    {
+      "names": [
+        "button mushroom",
+        "양송이",
+        "양송이버섯"
+      ],
+      "piece": 20
+    },
+    {
+      "names": [
+        "soy sauce",
+        "간장"
+      ],
+      "tbsp": 17,
+      "tsp": 5.7,
+      "cup": 230
+    },
+    {
+      "names": [
+        "sugar",
+        "설탕"
+      ],
+      "tbsp": 12,
+      "tsp": 4,
+      "cup": 200
+    },
+    {
+      "names": [
+        "salt",
+        "소금"
+      ],
+      "tbsp": 17,
+      "tsp": 5.7,
+      "cup": 290
+    },
+    {
+      "names": [
+        "flour",
+        "밀가루",
+        "박력분",
+        "중력분",
+        "강력분"
+      ],
+      "tbsp": 8,
+      "tsp": 2.7,
+      "cup": 110
+    },
+    {
+      "names": [
+        "butter",
+        "버터",
+        "무염버터"
+      ],
+      "tbsp": 14,
+      "tsp": 4.7,
+      "cup": 227
+    },
+    {
+      "names": [
+        "olive oil",
+        "올리브오일",
+        "기름",
+        "식용유"
+      ],
+      "tbsp": 13.5,
+      "tsp": 4.5,
+      "cup": 216
+    },
+    {
+      "names": [
+        "gochujang",
+        "고추장"
+      ],
+      "tbsp": 20,
+      "tsp": 6.7
+    },
+    {
+      "names": [
+        "doenjang",
+        "된장"
+      ],
+      "tbsp": 18,
+      "tsp": 6
+    },
+    {
+      "names": [
+        "milk",
+        "우유"
+      ],
+      "tbsp": 15,
+      "tsp": 5,
+      "cup": 245
+    },
+    {
+      "names": [
+        "rice",
+        "쌀",
+        "밥"
+      ],
+      "cup": 180
+    }
+  ],
+  "unit_labels": {
+    "ko": {
+      "piece": "개",
+      "clove": "쪽",
+      "tbsp": "큰술",
+      "tsp": "작은술",
+      "cup": "컵"
+    },
+    "en": {
+      "piece": "piece",
+      "clove": "clove",
+      "tbsp": "tablespoon",
+      "tsp": "teaspoon",
+      "cup": "cup"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_doc": "Exact-share settlement certainty (owner 2026-11-13/16). A receipt is certain only when the deposit equals EXACTLY the sum of integer shares (amount / n, no remainder) of its payments, with the same headcount n for each payment, and that is the only exact combination inside the window. No range/percent matching (owner 2026-11-10 reverted it). rival_gap_days: once a sibling sender of the same group is exactly certain, another exact fit whose payments are more than this many days older than the group's newest payment no longer makes the other members ambiguous.",
+  "window_days": 14,
+  "headcount_min": 2,
+  "headcount_max": 6,
+  "max_payments": 3,
+  "rival_gap_days": 7
+}
